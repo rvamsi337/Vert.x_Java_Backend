@@ -1,0 +1,60 @@
+= User-service
+
+image:https://img.shields.io/badge/vert.x-5.0.5-purple.svg[link="https://vertx.io"]
+
+This application was generated using http://start.vertx.io
+
+## Technologies & Tools Used
+- Java 22
+- Vert.x Web (HTTP routing and server)
+- JUnit 5 (unit testing)
+- Postman (manual API testing)
+- Maven (build and dependency management)
+- Docker (containerization)
+
+
+== Building
+
+To launch your tests:
+```
+./mvnw clean test
+```
+
+To package your application:
+```
+./mvnw clean package
+```
+
+To run your application:
+```
+./mvnw clean compile exec:java
+```
+
+## Docker Instructions
+
+First, build the fat JAR using Maven:
+
+```bash
+mvn clean package
+```
+Then build the Docker image:
+```
+docker build -t user-service 
+```
+Run the Docker Container
+```
+docker run --rm -p 8888:8888 user-service
+```
+The application will start and be accessible at:
+```
+http://localhost:8888
+```
+
+== Help
+
+* https://vertx.io/docs/[Vert.x Documentation]
+* https://stackoverflow.com/questions/tagged/vert.x?sort=newest&pageSize=15[Vert.x Stack Overflow]
+* https://groups.google.com/forum/?fromgroups#!forum/vertx[Vert.x User Group]
+* https://discord.gg/6ry7aqPWXy[Vert.x Discord]
+
+
